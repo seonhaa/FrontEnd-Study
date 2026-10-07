@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>탭 전환(페이지 이동 없음)</title>
+<body>
+    
+<!-- 버튼들 -->
+<div class="view-switch">
+  <button class="tab is-active" data-target="#view1" type="button">뷰 1</button>
+  <button class="tab" data-target="#view2" type="button">뷰 2</button>
+  <button class="tab" data-target="#view3" type="button">뷰 3</button>
+</div>
+
+<!-- 화면들 -->
+<div id="view1" class="view show">첫 번째 화면</div>
+<div id="view2" class="view">두 번째 화면</div>
+<div id="view3" class="view">세 번째 화면</div>
+
+<style>
+.view-switch{display:flex; gap:8px; margin-bottom:12px}
+.tab{padding:10px 14px; border-radius:999px; border:1px solid #d1d5db; background:#fff; cursor:pointer}
+.tab.is-active{background:#2563eb; color:#fff; border-color:#2563eb}
+.view{display:none; border:1px solid #e5e7eb; border-radius:12px; padding:16px}
+.view.show{display:block}
+</style>
+
+<script>
+const tabs = document.querySelectorAll('.view-switch .tab');
+const views = document.querySelectorAll('.view');
+tabs.forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    tabs.forEach(b=>b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+    views.forEach(v=>v.classList.remove('show'));
+    const target = document.querySelector(btn.dataset.target);
+    if(target) target.classList.add('show');
+  });
+});
+</script>
+</body>
+</html>
