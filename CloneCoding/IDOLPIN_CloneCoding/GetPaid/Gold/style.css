@@ -1,0 +1,159 @@
+.container {
+  margin: 0 auto;
+  text-align: center;
+  overflow: hidden;
+}
+
+.mission-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.mission-buttons span {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 60px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+/* ----- GOLD ----- */
+.btn.gold {
+  border: 3px solid #f2cf63;
+  background: #f2cf63;
+  color: #fff;
+}
+.btn.gold:hover {
+  background: #f2cf63;
+  color: #fff;
+}
+
+/* ----- DIAMOND ----- */
+.btn.diamond {
+  border: 3px solid #77bce5;
+  background: #fff;
+  color: #000;
+}
+.btn.diamond:hover {
+  background: #fff;
+  color: #c62828;
+}
+
+.btn img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* notification*/
+
+.noti {
+  display: block;
+  width: 98%;
+  margin: 10px auto 0;
+  padding: 20px 28px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.noti .top,
+.noti .end {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.noti img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.noti p {
+  font-size: 12px;
+  color: #333;
+  font-weight: 200;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Mission */
+.missionBx {
+  border: 2px solid #f2cf63;
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px 18px 10px;
+  width: 98%;
+  max-width: 620px;
+  margin: 10px auto;
+  box-sizing: border-box;
+}
+
+.missionBx .content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.missionBx .title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+  padding-left: 10px;
+  margin-top: 14px;
+  margin-bottom: 10px;
+}
+
+.missionBx .title img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.missionBx .desc {
+  font-size: 14px;
+  color: #5e6e80;
+  padding-left: 10px;
+  margin-top: 2px;
+  margin-bottom: 1px;
+}
+
+.missionBx .pin {
+  background: #f2cf63;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 16px;
+  padding: 8px 0;
+  width: 100%;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 100;
+}
+
+.missionBx .pin img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}

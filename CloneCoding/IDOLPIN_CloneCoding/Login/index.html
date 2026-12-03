@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- header, footer 공용 css -->
+    <link rel="stylesheet" href="../main/style.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet" />
+
+    <title>IDOLPIN</title>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <div class="header">
+      <a href="../home/index.html"
+        ><div class="icon">
+          <img src="../images/logo.png" />
+          <h1>IDOLPIN</h1>
+        </div>
+      </a>
+        <a href="#">Log in</a>
+      </div>
+    </div>
+
+    <!-- container -->
+    <div class="loginBx">
+      <h2 class="formTitle">Login</h2>
+      <hr />
+
+      <!-- 로그인 폼 -->
+      <form id="loginForm" class="loginForm">
+        <div class="login">
+          <span class="material-symbols-outlined"> person </span
+          ><input type="text" name="userName" placeholder="ID" required />
+        </div>
+        <div class="password">
+          <span class="material-symbols-outlined"> lock </span
+          ><input type="text" name="userPw" placeholder="Password" required />
+        </div>
+        <input type="submit" value="Login" />
+      </form>
+
+      <!-- 회원가입 & 계정 찾기 -->
+      <div class="finder">
+        <a href="#">Sign Up</a>
+        <a href="#">Find Account</a>
+      </div>
+
+      <hr />
+      <!-- 네이버 & 구글 로그인 -->
+      <div class="otherlogin">
+        <div class="naverLogin">
+          <a href="#"
+            ><img src="../GetPaid/images/naver.png" alt="" /><span
+              >Naver login</span
+            ></a
+          >
+        </div>
+
+        <div class="googleLogin">
+          <a href="#"
+            ><img src="../GetPaid/images/red-google.jpeg" alt="" /><span
+              >Google+ login</span
+            ></a
+          >
+        </div>
+      </div>
+      <hr />
+
+      <!-- Back btn -->
+      <div class="backBtn">
+        <a href="../home/index.html">Back to Home</a>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="footer-option">
+        <a href="../home/index.html"
+          ><span class="material-symbols-outlined"> home </span></a
+        >
+        <h3>Home</h3>
+      </div>
+      <div class="footer-option">
+        <a href="../GetPaid/Gold/index.html"
+          ><span class="material-symbols-outlined"> list </span></a
+        >
+        <h3>Get Paid</h3>
+      </div>
+      <div class="footer-option">
+        <a href="../Rank/index.html"><span class="material-symbols-outlined"> trophy </span></a>
+        <h3>Rank</h3>
+      </div>
+      <div class="footer-option">
+        <a href="#"><span class="material-symbols-outlined"> store </span></a>
+        <h3>Store</h3>
+      </div>
+      <div class="footer-option">
+        <a href="#"><span class="material-symbols-outlined"> person </span></a>
+        <h3>My Page</h3>
+      </div>
+      <div class="footer-option">
+        <a href="#"><span class="material-symbols-outlined"> menu </span></a>
+        <h3>Menu</h3>
+      </div>
+    </div>
+  </body>
+</html>

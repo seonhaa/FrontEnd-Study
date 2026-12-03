@@ -1,0 +1,218 @@
+/* home/ style.css */
+
+/*  CONTAINER  */
+.container {
+  max-width: 720px;
+  margin: 18px auto 80px;
+  padding: 0 18px;
+}
+
+.first {
+  position: relative;
+  height: 260px;
+  border-radius: 22px;
+  background: #f08884;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+.level .arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  opacity: 0.9;
+  cursor: pointer;
+}
+.level .arrow.left {
+  left: 10px;
+}
+.level .arrow.right {
+  right: 10px;
+}
+.level .material-symbols-outlined {
+  font-size: 26px;
+}
+
+/*  MIDDLE (CARDS) */
+.middle {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+}
+
+.card {
+  width: 90%;
+  position: relative;
+  display: flex;
+  gap: 16px;
+  padding: 18px 88px 18px 18px;
+  text-decoration: none;
+  border-radius: 22px;
+  color: #fff;
+  border: 2px solid #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+.card .content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 80px;
+}
+.card .title {
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: 0.3px;
+}
+.card .desc {
+  font-size: 16px;
+  opacity: 0.95;
+}
+.card .reward {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* GO */
+.card .go {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #fff;
+  color: #000;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* 카드별 배경 */
+.card.gold {
+  background: linear-gradient(135deg, #eac24a, #f2d06f);
+  color: #2b2300;
+}
+.card.dia {
+  background: linear-gradient(135deg, #5bc9e2, #3da3c9);
+}
+.card.purple {
+  background: linear-gradient(120deg, #7b3ef0, #a25adc 60%, #7b3ef0);
+}
+.card.ruby {
+  background: linear-gradient(135deg, #9e0d17, #c61e28);
+}
+
+/*  LAST  */
+.last {
+  position: relative;
+  margin-top: 22px;
+  margin-left: 25px;
+  padding: 0 12px;
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.last::-webkit-scrollbar {
+  height: 0;
+}
+
+/* 슬라이드 카드 */
+.slide {
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+  width: 360px;
+  height: 200px;
+  position: relative;
+  border-radius: 26px;
+  border: 2px solid #fff;
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  background: #eee;
+  cursor: pointer;
+}
+.slide .content,
+.slide img {
+  width: 100%;
+  height: 100%;
+}
+.slide.guide {
+  background: #9ed7f5;
+}
+.slide.naver {
+  background: #b3e27f;
+}
+.slide.lev {
+  background: #ffd86a;
+}
+
+/* 슬라이드 내 네비 버튼 */
+.last .nav {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  margin: 0 -6px;
+  align-self: center;
+  width: 56px;
+  height: 56px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+  font-size: 28px;
+  line-height: 0;
+  color: #333;
+}
+.last .prev {
+  left: 6px;
+}
+.last .next {
+  right: 6px;
+}
+
+/*  RANKING  */
+.ranking {
+  position: relative;
+  display: flex;
+  margin-top: 22px;
+  margin-left: 22px;
+  margin-right: 22px;
+  padding: 100px 88px 500px 30px;
+  border-radius: 22px;
+  background-color: #f6f6f6;
+  border: 2px solid #fff;
+  box-shadow: 0 10px 20px rgba(184, 103, 103, 0.08);
+  overflow: hidden;
+}
+.rankingCard .content {
+  display: flex;
+  position: relative;
+}
+.ranking a {
+  text-decoration: none;
+}
+.contentCard .title1 {
+  font-weight: 200;
+  font-size: 33px;
+}

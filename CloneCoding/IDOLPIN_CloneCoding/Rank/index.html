@@ -1,0 +1,141 @@
+<!-- Rank/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- header, footer 공용 css -->
+    <link rel="stylesheet" href="../main/style.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet" />
+
+    <title>IDOLPIN</title>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <div class="header">
+      <a href="../home/index.html"
+        ><div class="icon">
+          <img src="../images/logo.png" />
+          <h1>IDOLPIN</h1>
+        </div>
+      </a>
+      <div class="lang">
+        <img src="../images/google.png" />
+        <form>
+          <select name="언어 선택">
+            <option value="1" selected>언어 선택</option>
+            <option value="2">> 말레이어</option>
+            <option value="3">> 베트남어</option>
+            <option value="4">> 인도네시아어</option>
+            <option value="5">> 일본어</option>
+            <option value="6">> 태국어</option>
+          </select>
+        </form>
+        <a href="../Login/index.html">Log in</a>
+      </div>
+    </div>
+    <!-- CONTAINER -->
+    <div class="container">
+      <div class="view-switch">
+        <button class="tab is-active" data-target="#view1" type="button">
+          This Week
+        </button>
+        <button class="tab" data-target="#view2" type="button">
+          Last Week
+        </button>
+        <button class="tab" data-target="#view3" type="button">Monthly</button>
+      </div>
+
+      <!-- 화면들 -->
+      <div id="view1" class="view show">
+        <p>Ranking information is updated every 5 minutes.</p>
+        <div class="artistBx">
+          <!-- 1 ~ 10 -->
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+        </div>
+      </div>
+      <div id="view2" class="view">
+        <p>Ranking information is updated every 5 minutes.</p>
+        <div class="artistBx">
+          <!-- 1 ~ 10 -->
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+        </div>
+      </div>
+      <div id="view3" class="view">
+        <p>Ranking information is updated every 5 minutes.</p>
+        <div class="artistBx">
+          <!-- 1 ~ 10 -->
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+          <img src="images/무제.png" alt="" />
+        </div>
+      </div>
+    </div>
+    <button class="artistbtn">View All Artists</button>
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="footer-option">
+        <a href="../home/index.html"
+          ><span class="material-symbols-outlined"> home </span></a
+        >
+        <h3>Home</h3>
+      </div>
+      <div class="footer-option">
+        <a href="../GetPaid/Gold/index.html"
+          ><span class="material-symbols-outlined"> list </span></a
+        >
+        <h3>Get Paid</h3>
+      </div>
+      <div class="footer-option">
+        <a href="../Rank/index.html"
+          ><span class="material-symbols-outlined"> trophy </span></a
+        >
+        <h3>Rank</h3>
+      </div>
+      <div class="footer-option">
+        <a href="../Store/index.html"><span class="material-symbols-outlined"> store </span></a>
+        <h3>Store</h3>
+      </div>
+      <div class="footer-option">
+        <a href="#"><span class="material-symbols-outlined"> person </span></a>
+        <h3>My Page</h3>
+      </div>
+      <div class="footer-option">
+        <a href="#"><span class="material-symbols-outlined"> menu </span></a>
+        <h3>Menu</h3>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

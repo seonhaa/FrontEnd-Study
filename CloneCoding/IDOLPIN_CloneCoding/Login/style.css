@@ -1,0 +1,139 @@
+/* login/style.css */
+
+* {
+  padding: 0;
+  margin: 0;
+  border: none;
+  box-sizing: border-box;
+}
+.loginBx {
+  padding: 30px;
+  text-align: center;
+}
+
+.loginBx h2 {
+  font-size: 14px;
+  margin: 20px auto;
+  font-weight: 600;
+  color: #0d6efd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginForm {
+  margin-bottom: 30px;
+}
+
+.loginForm .login,
+.loginForm .password {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loginForm .material-symbols-outlined {
+  font-size: 37px;
+  background-color: #f6f6f6;
+  border-radius: 5px;
+  border: 2px solid #dee2e6;
+}
+.loginForm input {
+  width: 55%;
+  height: 40px;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 16px;
+  border: 2px solid #dee2e6;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+.loginForm input::placeholder {
+  font-size: 17px;
+  color: #444;
+}
+
+.loginForm input[type="submit"] {
+  width: 63%;
+  height: 60px;
+  margin-top: 9px;
+  background-color: #2575fc;
+  border-radius: 7px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: none;
+}
+.loginForm input[type="submit"]:hover {
+  background-color: #2a5dd0;
+}
+
+.finder {
+  display: flex;
+  margin-left: 100px;
+  margin-right: 100px;
+  max-width: 500px;
+  justify-content: space-between;
+}
+.finder a {
+  font-size: 14px;
+  letter-spacing: 1%;
+  text-decoration: none;
+  color: #444;
+  letter-spacing: -1px;
+}
+
+.otherlogin {
+  width: 60%;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.otherlogin .naverLogin a,
+.otherlogin .googleLogin a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  gap: 12px;
+}
+
+.otherlogin .naverLogin a {
+  background-color: #1fc800;
+}
+
+.otherlogin .googleLogin a {
+  background-color: #d64b3b;
+}
+
+.otherlogin img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.otherlogin .naverLogin a:hover {
+  background-color: #18a700;
+}
+.otherlogin .googleLogin a:hover {
+  background-color: #b53f32;
+}
+
+.backBtn {
+  margin-top: 20px;
+  margin-bottom: 60px;
+}
+.backBtn a {
+  text-decoration: none;
+  color: #444;
+}
